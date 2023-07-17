@@ -15,7 +15,10 @@ sample/
     └── WholeATAC
 
 ```
-2. Run the cell ranger below 
+
+2. Download REDEEM-V `git clone https://github.com/chenweng1991/REDEEM-V.git` 
+3. Assign path REDEEM=ThePathToREDEEM-V #The loacation where the REDEEM-V is downloaded to
+4. Run the commands below 
 ```bash
 $REDEEM/PrepData/makelibrary.sh # Run this inside the CellRanger folder. This will create a file called "Libraries"
 
