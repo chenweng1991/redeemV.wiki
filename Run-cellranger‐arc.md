@@ -15,7 +15,7 @@ sample/
     └── WholeATAC
 
 ```
-1. 
+2. Run the cell ranger below 
 ```bash
 $REDEEM/PrepData/makelibrary.sh # Run this inside the CellRanger folder. This will create a file called "Libraries"
 
