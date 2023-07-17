@@ -24,4 +24,6 @@ cellranger_path=Your_Path_To_cellranger-arc  #~/Cellranger-arc/cellranger-arc-2.
 ref=Your_Path_To_refdata-cellranger-arc-GRCh38-2020-A  #/lab/solexa_weissman/cweng/Genomes/10X/refdata-cellranger-arc-GRCh38-2020-A/
 Prefix=`dirname $(pwd) | xargs basename
 bsub -R "rusage[mem=200000]" $cellranger_path  count --id=$Prefix --reference=$ref --libraries=Libraries --localcores=32 --localmem=128
-
+# Note: the bsub -R "rusage[mem=200000]" can be replaced by your cluster system. Or just delete to run locally
+# --localcores=32 --localmem=128 needs to be adjusted based on your system
+```
