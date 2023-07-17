@@ -1,6 +1,6 @@
-# This page run a minimum cellranger-arc
+# Run a minimum cellranger-arc
 
-First, if ReDeeM experimental protocol are followed, and foldes are created following XXX,
+First, if ReDeeM experimental protocol are followed, and foldes are created following ,
 Go to /cellranger
 ```bash
 $REDEEM/PrepData/makelibrary.sh
