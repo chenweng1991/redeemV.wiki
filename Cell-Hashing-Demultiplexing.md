@@ -9,16 +9,26 @@ Cell hashing library structure:
 
 The barcode information can be found on Biolegend (eg, [A0257](https://www.biolegend.com/en-us/products/totalseq-a0257-anti-human-hashtag-7-antibody-16090))
 
+
 Some commonly used hash barcodes
-A0257 | TGTCTTTCCTGCCAG |  
--- | -- | --
-A0258 | CTCCTCTGCAATTAC |  
-A0259 | CAGTAGTCACGGTCA |  
-A0260 | ATTGACCCGCGTTAG |  
-A0262 | TAACGACCAGCCATA |  
-A0263 | AAATCTCTCAGGCTC |  
-A0264 | CTGTATGTCCGATTG |  
-A0265 | TAAGATTCAGAGCGA |  
+
+| Name1 | Name2 | Barcode |
+| --- | --- | --- |
+| A0251 | Hashtag1 | GTCAACTCTTTAGCG |
+| A0252 | Hashtag2 | TGATGGCCTATTGGG |
+| A0253 | Hashtag3 | TTCCGCCTCTCTTTG |
+| A0254 | Hashtag4 | AGTAAGTTCAGCGTA |
+| A0255 | Hashtag5 | AAGTATCGTTTCGCA |
+| A0255 | Hashtag6 | GGTTGCCAGATGTCA | 
+| A0257 | Hashtag7 | TGTCTTTCCTGCCAG |
+| A0258 | Hashtag8 | CTCCTCTGCAATTAC |  
+| A0259 | Hashtag9 | CAGTAGTCACGGTCA |  
+| A0260 | Hashtag10 | ATTGACCCGCGTTAG |  
+| A0262 | Hashtag12 | TAACGACCAGCCATA |  
+| A0263 | Hashtag13 | AAATCTCTCAGGCTC |  
+| A0264 | Hashtag14 | CTGTATGTCCGATTG |  
+| A0265 | Hashtag15 | TAAGATTCAGAGCGA | 
+
 
 A working folder should include the following
 ```
